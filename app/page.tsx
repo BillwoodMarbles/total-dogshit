@@ -30,7 +30,7 @@ export default function Home() {
 
           <div className="flex justify-center mt-8">
             <a
-              href="https://docs.google.com/forms/d/e/1FAIpQLSdQ8MG-Gzs8DwqF5ePp1Vk-6DjVGer9iI0jR6X3w1XVS9OeEQ/viewform?usp=sharing&ouid=116315251942665831953"
+              href="https://docs.google.com/forms/d/e/1FAIpQLSfOVjUjuFaCsjX0TAnUqd9C-5gRKqmxxtc7-W402jpEYN-YKw/viewform"
               className="group relative inline-flex items-center justify-center bg-yellow text-charcoal px-8 py-4 rounded-xl text-2xl font-anchor font-bold border-4 border-charcoal shadow-[6px_6px_0px_0px_rgba(19,19,19,1)] hover:shadow-[8px_8px_0px_0px_rgba(19,19,19,1)] hover:translate-x-[-2px] hover:translate-y-[-2px] active:shadow-[2px_2px_0px_0px_rgba(19,19,19,1)] active:translate-x-[4px] active:translate-y-[4px] transition-all duration-150 ease-out focus:outline-none uppercase tracking-wide"
               target="_blank"
               rel="noopener noreferrer"
