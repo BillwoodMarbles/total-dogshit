@@ -18,14 +18,14 @@ export default async function Home() {
       <Header />
       <main className="flex-1">
         {latest && (
-          <section className="relative overflow-hidden border-b-8 border-charcoal bg-coral px-4 py-20 md:px-8" id="latest-episode">
+          <section className="relative overflow-hidden border-b-8 border-charcoal bg-coral px-4 py-12 md:px-8 md:py-16" id="latest-episode">
             <div className="absolute left-[-125px] top-[-150px] z-0 opacity-30 motion-safe:animate-[spin-reverse_100s_linear_infinite]">
               <Image src="/flower-white.webp" alt="" width={500} height={500} />
             </div>
-            <div className="relative z-10 mx-auto grid max-w-4xl gap-8">
-              <h2 className="text-center text-5xl font-bold uppercase tracking-tight text-charcoal">Latest Episode</h2>
+            <div className="relative z-10 mx-auto grid max-w-4xl gap-6">
               <div className="grid gap-4">
                 <div className="flex flex-wrap items-center gap-3">
+                  <h2 className="bg-charcoal px-2 py-0.5 text-lg font-bold uppercase tracking-wide text-yellow">Latest Episode</h2>
                   {latest.number != null && (
                     <span className="border-4 border-charcoal bg-yellow px-2 font-anchor text-xl font-bold text-charcoal">Ep. {latest.number}</span>
                   )}
