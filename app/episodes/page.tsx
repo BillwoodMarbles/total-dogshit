@@ -10,6 +10,9 @@ import { episodeSlug, formatDate, getEpisodes, shortTitle, thumbnailUrl } from "
 
 const PER_PAGE = 12;
 
+// Always read Greenroom live.
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = {
   title: "Episodes | Total Dogshit",
   description: "Every episode of Total Dogshit, and whether the crew called it Good or Total Dogshit.",
