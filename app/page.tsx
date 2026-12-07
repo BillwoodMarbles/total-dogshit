@@ -34,7 +34,7 @@ export default async function Home() {
                 <Link href={`/episodes/${episodeSlug(latest)}`} className="hover:underline">
                   <h3 className="font-anchor text-3xl font-bold uppercase leading-none tracking-tight text-charcoal md:text-5xl">{shortTitle(latest.title)}</h3>
                 </Link>
-                {latest.movie && <p className="text-xl font-bold text-white md:text-2xl">{latest.movie}</p>}
+                {latest.movie && <p className="text-xl font-bold text-zinc-100 md:text-2xl">{latest.movie}</p>}
               </div>
               <Player youtubeId={latest.youtube_video_id} audioUrl={latest.audio_url} thumbnail={thumbnailUrl(latest.thumbnail_path)} title={shortTitle(latest.title)} />
               <div className="flex flex-wrap items-center justify-between gap-4">

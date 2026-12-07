@@ -42,7 +42,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ slug: 
               <span className="font-bold text-charcoal">{formatDate(e.release_at)}</span>
             </div>
             <h2 className="mt-3 text-4xl font-bold uppercase leading-none tracking-tight text-charcoal md:text-6xl">{shortTitle(e.title)}</h2>
-            {e.movie && <p className="mt-3 text-2xl font-bold text-white md:text-3xl">{e.movie}</p>}
+            {e.movie && <p className="mt-3 text-2xl font-bold text-zinc-100 md:text-3xl">{e.movie}</p>}
           </div>
         </section>
 

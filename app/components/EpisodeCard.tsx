@@ -19,7 +19,7 @@ export function EpisodeCard({ episode: e }: { episode: Episode }) {
       <div className="flex flex-1 flex-col gap-3 p-4">
         <Link href={`/episodes/${episodeSlug(e)}`} className="hover:text-coral">
           <h3 className="font-anchor text-2xl font-bold uppercase leading-tight tracking-tight text-charcoal">{shortTitle(e.title)}</h3>
-          {e.movie && <p className="mt-1 font-bold text-coral">{e.movie}</p>}
+          {e.movie && <p className="mt-1 font-bold text-zinc-500">{e.movie}</p>}
         </Link>
         <div className="mt-auto flex items-center justify-between">
           <span className="text-sm font-medium text-zinc-600">{formatDate(e.release_at)}</span>
