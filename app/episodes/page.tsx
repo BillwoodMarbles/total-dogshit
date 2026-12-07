@@ -24,8 +24,6 @@ export default async function EpisodesPage({ searchParams }: { searchParams: Pro
   const page = raw === undefined ? 1 : Number(raw);
   if (!Number.isInteger(page) || page < 1 || page > pages) notFound();
   const episodes = all.slice((page - 1) * PER_PAGE, page * PER_PAGE);
-  const rated = all.filter((e) => e.good + e.total_dogshit > 0);
-  const dogshit = rated.filter((e) => e.total_dogshit > e.good).length;
 
   return (
     <div className="flex min-h-screen flex-col bg-zinc-50 font-sans">
@@ -37,11 +35,6 @@ export default async function EpisodesPage({ searchParams }: { searchParams: Pro
           </div>
           <div className="relative z-10 mx-auto max-w-5xl text-center">
             <h2 className="text-5xl font-bold uppercase tracking-tight md:text-6xl">Episodes</h2>
-            {rated.length > 0 && (
-              <p className="mt-4 text-xl font-medium md:text-2xl">
-                The crew called {dogshit} of {rated.length} rated episode{rated.length === 1 ? "" : "s"} Total Dogshit.
-              </p>
-            )}
           </div>
         </section>
 

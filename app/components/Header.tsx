@@ -5,7 +5,7 @@ import { NavLinks } from "./NavLinks";
 export default function Header() {
   return (
     <header className="bg-yellow text-charcoal">
-      <div className="py-4 px-4 md:py-8 md:px-8 flex items-center justify-center md:justify-between">
+      <div className="py-3 px-4 md:py-4 md:px-8 flex items-center justify-center md:justify-between">
         <div className="flex items-center justify-center md:justify-start">
           <Link href="/" className="mr-2 md:mr-3 flex items-center gap-3">
             <Image
@@ -13,9 +13,9 @@ export default function Header() {
               alt="Total Dogshit"
               width={100}
               height={100}
-              className="w-20 h-20 md:w-28 md:h-28"
+              className="w-14 h-14 md:w-16 md:h-16"
             />
-            <h1 className="font-anchor font-bold text-4xl md:text-5xl uppercase tracking-tight leading-8">
+            <h1 className="font-anchor font-bold text-3xl md:text-4xl uppercase tracking-tight leading-7">
               Total Dogshit
             </h1>{" "}
           </Link>
@@ -33,7 +33,7 @@ export default function Header() {
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
-                    className="h-10 w-10"
+                    className="h-8 w-8"
                     fill="currentColor"
                     viewBox="0 0 24 24"
                   >
@@ -53,7 +53,7 @@ export default function Header() {
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     viewBox="0 0 448 512"
-                    className="h-10 w-10"
+                    className="h-8 w-8"
                     fill="currentColor"
                   >
                     <path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z" />
@@ -71,7 +71,7 @@ export default function Header() {
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
-                    className="h-10 w-10"
+                    className="h-8 w-8"
                     fill="currentColor"
                     viewBox="0 0 24 24"
                   >
@@ -90,7 +90,7 @@ export default function Header() {
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
-                    className="h-10 w-10"
+                    className="h-8 w-8"
                     fill="currentColor"
                     viewBox="0 0 24 24"
                   >
@@ -108,7 +108,7 @@ export default function Header() {
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
-                    className="h-10 w-10"
+                    className="h-8 w-8"
                     fill="currentColor"
                     viewBox="0 0 24 24"
                   >
@@ -136,7 +136,7 @@ export default function Header() {
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
-                className="h-10 w-10"
+                className="h-8 w-8"
                 fill="currentColor"
                 viewBox="0 0 24 24"
               >
@@ -156,7 +156,7 @@ export default function Header() {
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 448 512"
-                className="h-10 w-10"
+                className="h-8 w-8"
                 fill="currentColor"
               >
                 <path d="M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z" />
@@ -174,7 +174,7 @@ export default function Header() {
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
-                className="h-10 w-10"
+                className="h-8 w-8"
                 fill="currentColor"
                 viewBox="0 0 24 24"
               >
@@ -193,7 +193,7 @@ export default function Header() {
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
-                className="h-10 w-10"
+                className="h-8 w-8"
                 fill="currentColor"
                 viewBox="0 0 24 24"
               >
@@ -211,7 +211,7 @@ export default function Header() {
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
-                className="h-10 w-10"
+                className="h-8 w-8"
                 fill="currentColor"
                 viewBox="0 0 24 24"
               >
