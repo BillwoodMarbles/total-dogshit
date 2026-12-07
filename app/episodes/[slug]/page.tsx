@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { episode } = found;
   const thumb = thumbnailUrl(episode.thumbnail_path);
   return {
-    title: `${shortTitle(episode.title)} | Total Dogshit${episode.number != null ? ` Ep. ${episode.number}` : ""}`,
+    title: `${shortTitle(episode.title)}${episode.movie ? ` (${episode.movie})` : ""} | Total Dogshit${episode.number != null ? ` Ep. ${episode.number}` : ""}`,
     description: episode.description?.split("\n")[0]?.slice(0, 200) ?? undefined,
     openGraph: thumb ? { images: [{ url: thumb, width: 1280, height: 720 }] } : undefined,
   };
@@ -42,6 +42,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ slug: 
               <span className="font-bold text-charcoal">{formatDate(e.release_at)}</span>
             </div>
             <h2 className="mt-3 text-4xl font-bold uppercase leading-none tracking-tight text-charcoal md:text-6xl">{shortTitle(e.title)}</h2>
+            {e.movie && <p className="mt-3 text-2xl font-bold text-white md:text-3xl">{e.movie}</p>}
           </div>
         </section>
 

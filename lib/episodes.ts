@@ -10,6 +10,7 @@ export type Episode = {
   id: string;
   number: number | null;
   title: string;
+  movie: string | null;
   description: string | null;
   release_at: string | null;
   youtube_video_id: string | null;

@@ -4,7 +4,6 @@ import { Footer } from "./components/Footer";
 import Header from "./components/Header";
 import { Player } from "./components/Player";
 import { PlatformLinks } from "./components/PlatformLinks";
-import { VerdictStamp } from "./components/Verdict";
 import { EpisodeCard } from "./components/EpisodeCard";
 import { episodeSlug, formatDate, getEpisodes, shortTitle, thumbnailUrl } from "@/lib/episodes";
 
@@ -31,17 +30,17 @@ export default async function Home() {
                     <span className="border-4 border-charcoal bg-yellow px-2 font-anchor text-xl font-bold text-charcoal">Ep. {latest.number}</span>
                   )}
                   <span className="font-bold text-charcoal">{formatDate(latest.release_at)}</span>
-                  <span className="ml-auto"><VerdictStamp episode={latest} onCoral /></span>
                 </div>
                 <Link href={`/episodes/${episodeSlug(latest)}`} className="hover:underline">
                   <h3 className="font-anchor text-3xl font-bold uppercase leading-none tracking-tight text-charcoal md:text-5xl">{shortTitle(latest.title)}</h3>
                 </Link>
+                {latest.movie && <p className="text-xl font-bold text-white md:text-2xl">{latest.movie}</p>}
               </div>
               <Player youtubeId={latest.youtube_video_id} audioUrl={latest.audio_url} thumbnail={thumbnailUrl(latest.thumbnail_path)} title={shortTitle(latest.title)} />
               <div className="flex flex-wrap items-center justify-between gap-4">
                 <PlatformLinks episode={latest} />
                 <Link href={`/episodes/${episodeSlug(latest)}`} className="font-bold uppercase text-charcoal hover:underline">
-                  Verdict and details →
+                  Episode details →
                 </Link>
               </div>
             </div>
