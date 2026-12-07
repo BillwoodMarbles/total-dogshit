@@ -29,12 +29,14 @@ export default async function Home() {
                   {latest.number != null && (
                     <span className="border-4 border-charcoal bg-yellow px-2 font-anchor text-xl font-bold text-charcoal">Ep. {latest.number}</span>
                   )}
-                  <span className="font-bold text-charcoal">{formatDate(latest.release_at)}</span>
+                  <span className="font-semibold text-charcoal/80">
+                    {formatDate(latest.release_at)}
+                    {latest.movie && <> · {latest.movie}</>}
+                  </span>
                 </div>
                 <Link href={`/episodes/${episodeSlug(latest)}`} className="hover:underline">
                   <h3 className="font-anchor text-3xl font-bold uppercase leading-none tracking-tight text-charcoal md:text-5xl">{shortTitle(latest.title)}</h3>
                 </Link>
-                {latest.movie && <p className="text-xl font-bold text-zinc-100 md:text-2xl">{latest.movie}</p>}
               </div>
               <Player youtubeId={latest.youtube_video_id} audioUrl={latest.audio_url} thumbnail={thumbnailUrl(latest.thumbnail_path)} title={shortTitle(latest.title)} />
               <div className="flex flex-wrap items-center justify-between gap-4">

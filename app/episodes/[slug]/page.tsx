@@ -39,10 +39,12 @@ export default async function EpisodePage({ params }: { params: Promise<{ slug: 
             <Link href="/episodes" className="font-bold uppercase text-charcoal hover:underline">← All episodes</Link>
             <div className="mt-4 flex flex-wrap items-center gap-3">
               {e.number != null && <span className="border-4 border-charcoal bg-yellow px-2 font-anchor text-xl font-bold text-charcoal">Ep. {e.number}</span>}
-              <span className="font-bold text-charcoal">{formatDate(e.release_at)}</span>
+              <span className="font-semibold text-charcoal/80">
+                {formatDate(e.release_at)}
+                {e.movie && <> · {e.movie}</>}
+              </span>
             </div>
             <h2 className="mt-3 text-4xl font-bold uppercase leading-none tracking-tight text-charcoal md:text-6xl">{shortTitle(e.title)}</h2>
-            {e.movie && <p className="mt-3 text-2xl font-bold text-zinc-100 md:text-3xl">{e.movie}</p>}
           </div>
         </section>
 
