@@ -20,6 +20,11 @@ export default function Header() {
           </Link>
         </div>
 
+        <nav className="hidden md:flex items-center gap-6 font-anchor text-2xl font-bold uppercase">
+          <Link href="/" className="hover:underline decoration-4 underline-offset-4">Home</Link>
+          <Link href="/episodes" className="hover:underline decoration-4 underline-offset-4">Episodes</Link>
+        </nav>
+
         <div className="hidden md:flex items-center justify-end">
           <div>
             <ul className="flex items-center gap-4">
@@ -119,6 +124,11 @@ export default function Header() {
           </div>
         </div>
       </div>
+
+      <nav className="flex items-center justify-center gap-8 border-y-4 border-charcoal py-2 font-anchor text-xl font-bold uppercase md:hidden">
+        <Link href="/">Home</Link>
+        <Link href="/episodes">Episodes</Link>
+      </nav>
 
       <div className="bg-charcoal py-4 flex items-center justify-center md:hidden">
         <ul className="flex items-center gap-4 text-white">

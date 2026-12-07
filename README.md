@@ -34,3 +34,10 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Episodes
+
+`/episodes` and `/episodes/<number>` come from **Greenroom** (the show's management app) through its
+public `episode_feed`: titles, descriptions, thumbnails, YouTube/Spotify/Apple links, the audio file and
+each host's verdict. Pages refresh every 5 minutes. Optional env vars `GREENROOM_SUPABASE_URL` and
+`GREENROOM_PUBLISHABLE_KEY` override the defaults in `lib/episodes.ts`.
