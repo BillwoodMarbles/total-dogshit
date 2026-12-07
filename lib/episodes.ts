@@ -4,8 +4,6 @@ const SUPABASE_URL = process.env.GREENROOM_SUPABASE_URL ?? "https://xicotmlkhvfu
 const SUPABASE_KEY = process.env.GREENROOM_PUBLISHABLE_KEY ?? "sb_publishable_xihkAi836Yv_kVZEgZ4aBQ_FstMjhtj";
 const SHOW = "total-dogshit";
 
-export const REVALIDATE_SECONDS = 300;
-
 export type Verdict = "good" | "total_dogshit";
 
 export type Episode = {
@@ -32,7 +30,7 @@ export async function getEpisodes(): Promise<Episode[]> {
       method: "POST",
       headers: { apikey: SUPABASE_KEY, authorization: `Bearer ${SUPABASE_KEY}`, "content-type": "application/json" },
       body: JSON.stringify({ brand_slug: SHOW }),
-      next: { revalidate: REVALIDATE_SECONDS, tags: ["episodes"] },
+      cache: "no-store", // always read Greenroom live; no timed refresh
     });
     if (!res.ok) throw new Error(`Episode feed answered ${res.status}`);
     return (await res.json()) as Episode[];

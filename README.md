@@ -39,5 +39,5 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 `/episodes` and `/episodes/<number>` come from **Greenroom** (the show's management app) through its
 public `episode_feed`: titles, descriptions, thumbnails, YouTube/Spotify/Apple links, the audio file and
-each host's verdict. Pages refresh every 5 minutes. Optional env vars `GREENROOM_SUPABASE_URL` and
+each host's verdict. Pages read Greenroom on every visit, so changes show up immediately. Optional env vars `GREENROOM_SUPABASE_URL` and
 `GREENROOM_PUBLISHABLE_KEY` override the defaults in `lib/episodes.ts`.

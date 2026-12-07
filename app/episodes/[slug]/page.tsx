@@ -8,8 +8,6 @@ import { HostVerdicts, VerdictStamp } from "../../components/Verdict";
 import { PlatformLinks } from "../../components/PlatformLinks";
 import { episodeSlug, formatDate, getEpisode, shortTitle, thumbnailUrl } from "@/lib/episodes";
 
-export const revalidate = 300;
-
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const found = await getEpisode((await params).slug);
   if (!found) return { title: "Episode not found | Total Dogshit" };

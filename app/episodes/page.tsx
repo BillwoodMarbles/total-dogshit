@@ -7,8 +7,6 @@ import { VerdictStamp } from "../components/Verdict";
 import { PlatformLinks } from "../components/PlatformLinks";
 import { episodeSlug, formatDate, getEpisodes, shortTitle, thumbnailUrl } from "@/lib/episodes";
 
-export const revalidate = 300;
-
 export const metadata: Metadata = {
   title: "Episodes | Total Dogshit",
   description: "Every episode of Total Dogshit, and whether the crew called it Good or Total Dogshit.",
