@@ -18,39 +18,6 @@ export default async function Home() {
     <div className="flex min-h-screen flex-col bg-zinc-50 font-sans dark:bg-charcoal">
       <Header />
       <main className="flex-1">
-        <section
-          className="bg-navy text-white py-20 border-b-8 border-charcoal px-4 md:px-8 relative overflow-hidden"
-          id="suggest-a-movie"
-        >
-          <div className="flex items-center justify-center absolute top-[-70px] right-[-55px] md:top-[-130px] md:right-[-100px] z-0 opacity-20 motion-safe:animate-[spin_100s_linear_infinite]">
-            <Image
-              src="/flower-white.webp"
-              alt="Flower"
-              width={400}
-              height={400}
-              className="w-[300px] h-[300px] md:w-[400px] md:h-[400px]"
-            />
-          </div>
-          <h2 className="mb-8 text-center text-5xl font-bold text-white uppercase tracking-tight">
-            Suggest a Movie!
-          </h2>
-          <p className="text-center text-2xl text-white font-medium max-w-2xl mx-auto">
-            Got a movie you want to see reviewed? Submit it here to be entered
-            into our monthly audience pick!
-          </p>
-
-          <div className="flex justify-center mt-8">
-            <a
-              href="https://docs.google.com/forms/d/e/1FAIpQLSfOVjUjuFaCsjX0TAnUqd9C-5gRKqmxxtc7-W402jpEYN-YKw/viewform"
-              className="group relative inline-flex items-center justify-center bg-yellow text-charcoal px-8 py-4 rounded-xl text-2xl font-anchor font-bold border-4 border-charcoal shadow-[6px_6px_0px_0px_rgba(19,19,19,1)] hover:shadow-[8px_8px_0px_0px_rgba(19,19,19,1)] hover:translate-x-[-2px] hover:translate-y-[-2px] active:shadow-[2px_2px_0px_0px_rgba(19,19,19,1)] active:translate-x-[4px] active:translate-y-[4px] transition-all duration-150 ease-out focus:outline-none uppercase tracking-wide"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Submit a Movie
-            </a>
-          </div>
-        </section>
-
         {latest && (
           <section className="relative overflow-hidden border-b-8 border-charcoal bg-coral px-4 py-20 md:px-8" id="latest-episode">
             <div className="absolute left-[-125px] top-[-150px] z-0 opacity-30 motion-safe:animate-[spin-reverse_100s_linear_infinite]">
@@ -99,6 +66,38 @@ export default async function Home() {
             </div>
           </section>
         )}
+        <section
+          className="bg-navy text-white py-20 border-b-8 border-charcoal px-4 md:px-8 relative overflow-hidden"
+          id="suggest-a-movie"
+        >
+          <div className="flex items-center justify-center absolute top-[-70px] right-[-55px] md:top-[-130px] md:right-[-100px] z-0 opacity-20 motion-safe:animate-[spin_100s_linear_infinite]">
+            <Image
+              src="/flower-white.webp"
+              alt="Flower"
+              width={400}
+              height={400}
+              className="w-[300px] h-[300px] md:w-[400px] md:h-[400px]"
+            />
+          </div>
+          <h2 className="mb-8 text-center text-5xl font-bold text-white uppercase tracking-tight">
+            Suggest a Movie!
+          </h2>
+          <p className="text-center text-2xl text-white font-medium max-w-2xl mx-auto">
+            Got a movie you want to see reviewed? Submit it here to be entered
+            into our monthly audience pick!
+          </p>
+
+          <div className="flex justify-center mt-8">
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSfOVjUjuFaCsjX0TAnUqd9C-5gRKqmxxtc7-W402jpEYN-YKw/viewform"
+              className="group relative inline-flex items-center justify-center bg-yellow text-charcoal px-8 py-4 rounded-xl text-2xl font-anchor font-bold border-4 border-charcoal shadow-[6px_6px_0px_0px_rgba(19,19,19,1)] hover:shadow-[8px_8px_0px_0px_rgba(19,19,19,1)] hover:translate-x-[-2px] hover:translate-y-[-2px] active:shadow-[2px_2px_0px_0px_rgba(19,19,19,1)] active:translate-x-[4px] active:translate-y-[4px] transition-all duration-150 ease-out focus:outline-none uppercase tracking-wide"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Submit a Movie
+            </a>
+          </div>
+        </section>
       </main>
       <Footer />
     </div>
