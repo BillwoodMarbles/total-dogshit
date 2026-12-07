@@ -1,9 +1,10 @@
 import Link from "next/link";
 import Image from "next/image";
+import { NavLinks } from "./NavLinks";
 
 export default function Header() {
   return (
-    <header className="bg-yellow text-charcoal md:border-b-8 md:border-charcoal md:shadow-[0px_8px_0px_0px_rgba(19,19,19,1)]">
+    <header className="bg-yellow text-charcoal">
       <div className="py-4 px-4 md:py-8 md:px-8 flex items-center justify-center md:justify-between">
         <div className="flex items-center justify-center md:justify-start">
           <Link href="/" className="mr-2 md:mr-3 flex items-center gap-3">
@@ -19,11 +20,6 @@ export default function Header() {
             </h1>{" "}
           </Link>
         </div>
-
-        <nav className="hidden md:flex items-center gap-6 font-anchor text-2xl font-bold uppercase">
-          <Link href="/" className="hover:underline decoration-4 underline-offset-4">Home</Link>
-          <Link href="/episodes" className="hover:underline decoration-4 underline-offset-4">Episodes</Link>
-        </nav>
 
         <div className="hidden md:flex items-center justify-end">
           <div>
@@ -125,12 +121,11 @@ export default function Header() {
         </div>
       </div>
 
-      <nav className="flex items-center justify-center gap-8 border-y-4 border-charcoal py-2 font-anchor text-xl font-bold uppercase md:hidden">
-        <Link href="/">Home</Link>
-        <Link href="/episodes">Episodes</Link>
+      <nav aria-label="Site" className="bg-charcoal px-4 md:px-8">
+        <NavLinks />
       </nav>
 
-      <div className="bg-charcoal py-4 flex items-center justify-center md:hidden">
+      <div className="bg-charcoal py-3 flex items-center justify-center border-t-2 border-yellow/30 md:hidden">
         <ul className="flex items-center gap-4 text-white">
           <li className="flex">
             <a
