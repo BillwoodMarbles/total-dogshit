@@ -3,10 +3,9 @@ import Image from "next/image";
 import Link from "next/link";
 import Header from "../components/Header";
 import { Footer } from "../components/Footer";
-import { VerdictStamp } from "../components/Verdict";
-import { PlatformLinks } from "../components/PlatformLinks";
+import { EpisodeCard } from "../components/EpisodeCard";
 import { notFound } from "next/navigation";
-import { episodeSlug, formatDate, getEpisodes, shortTitle, thumbnailUrl } from "@/lib/episodes";
+import { getEpisodes } from "@/lib/episodes";
 
 const PER_PAGE = 12;
 
@@ -51,29 +50,7 @@ export default async function EpisodesPage({ searchParams }: { searchParams: Pro
             <p className="text-center text-xl text-charcoal">Episodes are loading backstage. Check back in a minute.</p>
           ) : (
             <ul className="mx-auto grid max-w-6xl gap-8 sm:grid-cols-2 lg:grid-cols-3">
-              {episodes.map((e) => {
-                const thumb = thumbnailUrl(e.thumbnail_path);
-                return (
-                  <li key={e.id} className="flex flex-col border-4 border-charcoal bg-white shadow-[6px_6px_0px_0px_rgba(19,19,19,1)]">
-                    <Link href={`/episodes/${episodeSlug(e)}`} className="group relative block aspect-video overflow-hidden border-b-4 border-charcoal bg-charcoal">
-                      {thumb && <Image src={thumb} alt="" fill sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" className="object-cover transition-transform duration-300 group-hover:scale-105" />}
-                      {e.number != null && (
-                        <span className="absolute left-2 top-2 border-4 border-charcoal bg-yellow px-2 font-anchor text-lg font-bold text-charcoal">Ep. {e.number}</span>
-                      )}
-                      <span className="absolute bottom-3 right-3"><VerdictStamp episode={e} /></span>
-                    </Link>
-                    <div className="flex flex-1 flex-col gap-3 p-4">
-                      <Link href={`/episodes/${episodeSlug(e)}`} className="hover:text-coral">
-                        <h3 className="font-anchor text-2xl font-bold uppercase leading-tight tracking-tight text-charcoal">{shortTitle(e.title)}</h3>
-                      </Link>
-                      <div className="mt-auto flex items-center justify-between">
-                        <span className="text-sm font-medium text-zinc-600">{formatDate(e.release_at)}</span>
-                        <PlatformLinks episode={e} compact />
-                      </div>
-                    </div>
-                  </li>
-                );
-              })}
+              {episodes.map((e) => <EpisodeCard key={e.id} episode={e} />)}
             </ul>
           )}
           {pages > 1 && <Pagination page={page} pages={pages} />}

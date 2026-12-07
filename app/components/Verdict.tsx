@@ -8,10 +8,11 @@ const STAMP = {
 } as const;
 
 /** The crew's overall call, as a stamp. */
-export function VerdictStamp({ episode, size = "md" }: { episode: Episode; size?: "md" | "lg" }) {
+export function VerdictStamp({ episode, size = "md", onCoral = false }: { episode: Episode; size?: "md" | "lg"; onCoral?: boolean }) {
   const v = overall(episode);
   if (!v) return null;
-  const s = STAMP[v];
+  // a coral stamp would vanish on a coral section, so flip it there
+  const s = onCoral && v === "total_dogshit" ? { ...STAMP[v], className: "bg-charcoal text-coral" } : STAMP[v];
   return (
     <span
       className={`inline-block -rotate-3 border-4 border-charcoal font-anchor font-bold uppercase tracking-tight shadow-[4px_4px_0px_0px_rgba(19,19,19,1)] ${s.className} ${
